@@ -1,0 +1,3 @@
+maxbot-chatbot-python
+asyncpg
+sqlalchemy
